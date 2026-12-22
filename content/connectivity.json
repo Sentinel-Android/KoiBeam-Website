@@ -1,0 +1,47 @@
+[
+  {
+    "id": "casting",
+    "title": "Casting",
+    "eyebrow": "CASTING",
+    "headline": "A window or a desktop",
+    "description": "Keep the rest of your desktop out of view by sharing a single app, or choose an entire display for a walkthrough.",
+    "status": "planned",
+    "visual": "network",
+    "steps": [
+      "Choose a screen or window",
+      "Send picture and sound",
+      "Control with touch or a keyboard"
+    ],
+    "note": "Planned for Windows hosts first."
+  },
+  {
+    "id": "gaming",
+    "title": "Gaming",
+    "eyebrow": "GAMING",
+    "headline": "Games from your PC",
+    "description": "Run the game on your PC and use your phone as the display. The planned controls include an on-screen gamepad and physical controllers.",
+    "status": "planned",
+    "visual": "network",
+    "steps": [
+      "Launch on the host",
+      "Stream the rendered frames",
+      "Send controller input back"
+    ],
+    "note": "Low latency is a design goal. No performance results are available yet."
+  },
+  {
+    "id": "files",
+    "title": "File Access",
+    "eyebrow": "FILE ACCESS",
+    "headline": "Just the files you need",
+    "description": "A separate mode will let you browse and transfer files in folders the host has chosen to share.",
+    "status": "planned",
+    "visual": "network",
+    "steps": [
+      "Choose approved folders",
+      "Browse on the client",
+      "Transfer selected files"
+    ],
+    "note": "File access is part of the roadmap."
+  }
+]
